@@ -5,3 +5,4 @@ Welcome to the ToolbitSDK wiki!
 | Linux   |  OK  |  OK  |   OK   |
 | Mac     |      |      |        |
 | Windows |  OK  |      |        |
+| MSYS2+GCC |  OK  |  OK  |        |
