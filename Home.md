@@ -5,7 +5,7 @@ Welcome to the ToolbitSDK wiki!
 | Linux       |      |  OK  |   x  |      |   x  |
 | Mac         |      |      |      |      |      |
 | Windows     |      |      |      |      |      |
-| MSYS2+MinGW |  OK  |  OK  |      |      |      |
+| MSYS2+MinGW |  OK  |  OK  |      |      |  OK  |
 
 
 | OS          | C++  | Ruby | Python | JavaScript | Electron |
