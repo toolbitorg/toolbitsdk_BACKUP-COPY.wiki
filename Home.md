@@ -3,7 +3,7 @@ Welcome to the ToolbitSDK wiki!
 After electron app is split
 
 | OS          | C++  | Ruby | Python | Electron |
-|:---:|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|
 | Linux       |      |      |      |  OK  |
 | Mac         |      |      |      |  OK  |
 | Windows     |      |      |      |      |
