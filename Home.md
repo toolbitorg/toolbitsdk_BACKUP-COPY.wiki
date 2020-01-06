@@ -4,10 +4,10 @@ After electron app is split
 
 | OS          | C++  | Ruby | Python | Electron |
 |:---:|:---:|:---:|:---:|:---:|
-| Linux       |      |  　  |      |  OK  |
+| Linux       |      |  OK  |  OK  |  OK  |
 | Mac         |      |      |      |  OK  |
 | Windows     |      |      |      |      |
-| MSYS2+MinGW |      |  OK  |      |  OK  |
+| MSYS2+MinGW |      |  OK  |  OK  |  OK  |
 
 before electron app is split
 
