@@ -26,3 +26,21 @@ before electron app is split
 | Mac         |  OK  |  OK  |  OK  |  OK  |  OK  |
 | Windows     |  OK  |      |      |  OK  |  OK  |
 | MSYS2+MinGW |  OK  |  OK  |      |      |      |
+
+
+
+
+Mac
+
+Build SDK
+1. Install Xtool
+2. Install homebrew
+3. brew install pcre
+4. cd src; make
+
+Build Electron app
+1. Install swig-4.0.1
+2. Install npm
+3. Install nodejs
+4. npm install -g node-gyp
+5. cd bindings/electron; make
