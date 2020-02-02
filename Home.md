@@ -5,7 +5,7 @@ After electron app is split
 | OS          | C++  | Ruby | Python | Electron |
 |:---:|:---:|:---:|:---:|:---:|
 | Linux       |      |  OK  |  OK  |  OK  |
-| Mac         |      |      |      |  OK  |
+| Mac         |      |      |  OK  |  OK  |
 | Windows     |      |      |      |      |
 | MSYS2+MinGW |      |  OK  |  OK  |  OK  |
 
