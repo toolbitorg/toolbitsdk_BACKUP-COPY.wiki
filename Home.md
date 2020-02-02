@@ -6,7 +6,7 @@ After electron app is split
 |:---:|:---:|:---:|:---:|:---:|
 | Linux       |      |  OK  |  OK  |  OK  |
 | Mac         |      |      |  OK  |  OK  |
-| Windows     |      |      |      |      |
+| Windows     |      |      |  OK  |      |
 | MSYS2+MinGW |      |  OK  |  OK  |  OK  |
 
 before electron app is split
