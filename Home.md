@@ -9,6 +9,13 @@ After electron app is split
 | Windows     |      |      |  OK  |      |
 | MSYS2+MinGW |      |  OK  |  OK  |  OK  |
 
+
+### Raspberry Pi
+* sudo apt install libudev-dev
+* pip3 install toolbit-lib
+
+
+
 before electron app is split
 
 
