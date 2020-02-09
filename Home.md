@@ -14,7 +14,13 @@ After electron app is split
 * sudo apt install libudev-dev
 * pip3 install toolbit-lib
 
-
+sudo apt install libpcre3-dev
+wget http://prdownloads.sourceforge.net/swig/swig-4.0.1.tar.gz
+tar xvzf swig-4.0.1.tar.gz
+cd swig-4.0.1
+./configure
+make
+sudo make install
 
 before electron app is split
 
